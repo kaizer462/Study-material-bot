@@ -6,8 +6,8 @@ import telebot
 from telebot.types import InlineKeyboardButton, InlineKeyboardMarkup
 
 BOT_TOKEN = os.environ["BOT_TOKEN"]
-CHANNEL_ID = os.environ["-1003918025806"]   # e.g. @my_study_channel or -100...
-CHANNEL_URL = os.environ["https://t.me/+XT--lsdx27wwZmY9"]      # e.g. https://t.me/my_study_channel
+CHANNEL_ID = os.environ["CHANNEL_CHAT_ID"]
+CHANNEL_URL = os.environ["CHANNEL_URL"]      # e.g. https://t.me/my_study_channel
 VIDEOS = json.loads(os.environ.get("VIDEOS_JSON", "{}"))
 
 bot = telebot.TeleBot(BOT_TOKEN)
