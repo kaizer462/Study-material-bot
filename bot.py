@@ -31,7 +31,7 @@ def start(message):
 
     if not joined_channel(message.from_user.id):
         kb = InlineKeyboardMarkup()
-        kb.add(InlineKeyboardButton("Join Channel", url=https://t.me/+PYI88QmmL9xlYTc1))
+        kb.add(InlineKeyboardButton("Join Channel", url=CHANNEL_URL))
         kb.add(
             InlineKeyboardButton(
                 "I Joined - Send Video",
