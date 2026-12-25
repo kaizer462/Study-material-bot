@@ -5,7 +5,7 @@ from flask import Flask
 import telebot
 from telebot.types import InlineKeyboardButton, InlineKeyboardMarkup
 
-BOT_TOKEN = os.environ["9047421666:AAHn5Pe3AVX0KrFfhN3iFrxUDkRz_URtnlk"]
+BOT_TOKEN = os.environ["BOT_TOKEN"]
 CHANNEL_ID = os.environ["-1003918025806"]   # e.g. @my_study_channel or -100...
 CHANNEL_URL = os.environ["https://t.me/+XT--lsdx27wwZmY9"]      # e.g. https://t.me/my_study_channel
 VIDEOS = json.loads(os.environ.get("VIDEOS_JSON", "{}"))
