@@ -146,7 +146,7 @@ def remove_admin(message):
 @bot.message_handler(commands=["admins"])
 def list_admins(message):
     if not is_admin(message.from_user.id):
-        bot.reply_to(message, ADMIN SE APNI MAA CHUDWA)
+        bot.reply_to(message, "ADMIN SE APNI MAA CHUDWA")
         return
 
     extras = ", ".join(str(i) for i in sorted(extra_admins)) or "None"
@@ -172,7 +172,7 @@ def start(message):
                 url=f"https://t.me/{BOT_USERNAME}?start={code}",
             )
         )
-        bot.send_message(message.chat.id, "Please join the channel first.", reply_markup=kb)
+        bot.send_message(message.chat.id, "channel to join krle madarchod", reply_markup=kb)
         return
 
     chat_id, msg_id = decoded
