@@ -75,7 +75,7 @@ def decode_code(code: str):
 @bot.message_handler(commands=["addvdo"])
 def add_video(message):
     if not is_admin(message.from_user.id):
-        bot.reply_to(message, ADMIN SE APNI MAA XUDWA AUR ADMIN KA ACCESS LELE)
+        bot.reply_to(message, ADMIN_DENIED_MSG)
         return
 
     parts = message.text.split(maxsplit=1)
@@ -85,7 +85,7 @@ def add_video(message):
 
     parsed = parse_video_link(parts[1].strip())
     if not parsed:
-        bot.reply_to(message, "VDO NHI MILEGA M44DARCH8D HILA HILA KE LAKDI BAN GYA HAI")
+        bot.reply_to(message, "ADMIN_DENIED_MSG")
         return
 
     chat_id, msg_id, code = parsed
