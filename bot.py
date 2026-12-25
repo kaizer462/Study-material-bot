@@ -126,7 +126,7 @@ def add_admin(message):
 @bot.message_handler(commands=["removeadmin"])
 def remove_admin(message):
     if not is_admin(message.from_user.id):
-        bot.reply_to(message, ADMIN KO BAAP BOL)
+        bot.reply_to(message, "ADMIN KA NAAM SUNA HAI!?")
         return
 
     parts = message.text.split()
